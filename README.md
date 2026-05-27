@@ -179,7 +179,18 @@ Dépendances clés :
 1. Créez une branche dédiée.
 2. Travaillez sur vos modifications.
 3. Ouvrez une pull request.
+## Données et Modèles
 
+### Dataset
+Le jeu de données utilisé pour l'analyse et l'entraînement est situé dans le dossier `/data`.
+- **Fichier principal** : `dataset_pcd_final.csv`
+- **Script d'analyse** : Le fichier `analyseur.py` présent dans le même dossier permet de manipuler et traiter ce jeu de données.
+
+### Notebooks d'expérimentation
+Le processus d'analyse, de nettoyage et d'expérimentation est documenté dans les notebooks Jupyter situés dans `backend/app/scripts/` :
+- `notebook039648f3b6-1.ipynb` : Exploration initiale et nettoyage des données et Entraînement et validation des modèles de prédiction.
+
+Ces notebooks détaillent les étapes de transformation du `dataset_pcd_final` en modèles prédictifs exploitables par le backend.
 ## Licence
 
 Ajoutez ici la licence du projet (par ex. MIT, Apache 2.0, etc.).
